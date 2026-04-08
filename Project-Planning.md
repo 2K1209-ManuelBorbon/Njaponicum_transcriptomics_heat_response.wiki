@@ -1,13 +1,12 @@
 ## Contents
-1. [Overview](#Overview)
-2. [Software and analyses](#Software-and-analyses)
-3. [Time frame](#Time-frame)
-4. [Data management](#Data-management)
-5. [References](#References)
+- [Overview](#Overview)
+- [Software and analyses](#Software-and-analyses)
+- [Time frame](#Time-frame)
+- [Data management](#Data-management)
+- [References](#References)
 
 ## Overview
-Assembling chromosome 3 of _Niphotrichum japonicum_ is the main aim of this project, this allows to focus resources on this particular region of interest. The assembly while be polished using long-reads and later short-reads. The data used is retrieved from the paper by Zhou et al. (2023), where they hold genomic data Illumina short-reads, Nanopore long-reads and Hi-C proximity-ligation reads, and RNA-seq data retrieved from the gametophytes exposed to 42°C for 1h, 3h, 6h and 12h with three replicates per time point. This expression data will be used to identify heat-responsive genes.
-## Software and analyses
+_Niphotrichum japonicum_ is a bryophyte that can survive long periods of time under conditions of heat and drought stress. Therefore, the aim of this project is to _de novo_ assembled the chromosome 3 of _Niphotrichum japonicum_, it was preferred to focus on chromosome 3 due to lack of time and resources to identify heat-responsive genes. The data will be retrieved form the paper by Zhou et al. (2023), and it consists of genomic data (Illumina short-reads, Nanopore long-reads, Hi-C proximity-ligation reads, and RNA-seq) retrieved from the gametophytes exposed at 42°C for 1h, 3h, 6h and 12h with three replicates per time point.
 ### Genome assembly
 As the data is already cleaned, trimming is not a requirement for the assembly of chromosome 3. The software of choice is **Flye**, but different softwares like Canu, Pilon, or deepvariant will be used to determine the quality of the final chromosome 3 assembly. Additionally, the RNA assembly  will be done using **Trinity** and the Scaffolding assembly by **Yahs**.
 ### Assembly evaluation
