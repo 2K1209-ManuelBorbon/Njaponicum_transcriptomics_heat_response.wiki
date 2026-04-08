@@ -7,6 +7,7 @@
 
 ## Overview
 _Niphotrichum japonicum_ is a bryophyte that can survive long periods of time under conditions of heat and drought stress. Therefore, the aim of this project is to _de novo_ assembled the chromosome 3 of _Niphotrichum japonicum_, it was preferred to focus on chromosome 3 due to lack of time and resources to identify heat-responsive genes. The data will be retrieved form the paper by Zhou et al. (2023), and it consists of genomic data (Illumina short-reads, Nanopore long-reads, Hi-C proximity-ligation reads, and RNA-seq) retrieved from the gametophytes exposed at 42°C for 1h, 3h, 6h and 12h with three replicates per time point.
+## Software and analyses
 ### Genome assembly
 As the data is already cleaned, trimming is not a requirement for the assembly of chromosome 3. The software of choice is **Flye**, but different softwares like Canu, Pilon, or deepvariant will be used to determine the quality of the final chromosome 3 assembly. Additionally, the RNA assembly  will be done using **Trinity** and the Scaffolding assembly by **Yahs**.
 ### Assembly evaluation
