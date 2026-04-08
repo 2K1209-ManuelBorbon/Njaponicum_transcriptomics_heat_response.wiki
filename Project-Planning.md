@@ -73,17 +73,17 @@ Multiple assemblers will be tested and evaluated. At first, default parameters w
 
 ### Differential Expression and gene enrichment analysis
 - **Deseq2** [13]  
-  Version:  
   Reason: Library in R that can be used to detect differentially expressed genes. Therefore an R script will be written to perform the analyses. 
 
 - **rrvgo** [14]  
-  Version:  
   Reason: The gene enrichment analyses will be performed using an R script with the library **rrvgo**
 
 ### Protein clustering
-- **Orthofinder**  
+- **Orthofinder** [12]  
   Version: 2.5.5-foss-2024a  
-  Reason: The point of this software is to analyze and find orthologues and orthogroups [12]
+  Reason: The point of this software is to analyze and find orthologues and orthogroups  
+  Input: 1 Fasta file with amino acid sequences.    
+  Output: Several files describing orthologues and orthogroups. Relating orthogroups it creates 3 files, 2 .csv and 1 .txt, 2 count based files, one .txt and .csv, and 3 files about orthogroup statistics in a .csv format.
 ## Time frame
 This time accounts for estimated amount of time dedicated to each task and the amount of time it will take running. The format for "Deadline" is the following dd-mm-yy.
 | Phase| Time duration | Deadline |
