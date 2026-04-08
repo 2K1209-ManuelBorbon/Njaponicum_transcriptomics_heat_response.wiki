@@ -43,20 +43,20 @@ Multiple assemblers will be tested and evaluated. At first, default parameters w
 ### Annotation
 - **BRAKER2**
   Version: 3.0.8-foss-2024a
-  Reason: This is a tool for whole genome annotation software which uses BRAKER[9][10]
+  Reason: This is a tool for whole genome annotation software which uses BRAKER [9] [10]
 ### Mapping
-**BWA** is the preferred software for alignments.
--Pilon
-Version: 1.24-Java-17
-Reason: The assembly will be improved using Illumina short reads.[6]
--DeepVariant
-Version:
-Reason:
+- **BWA**
+  Version: 0.7.18-GCCcore-13.3.0 
+  Reason: The purpose of mapping is to relate the short sequence files to the assembly. This tool is suitable for large genomes [11]
+- **Pilon**
+  Version: 1.24-Java-17
+  Reason: The assembly will be improved using Illumina short reads.[6]
 ### Differential Expression and gene enrichment analysis
 **Deseq2** is a library in R that can be used to detect diferentially expressed genes. Therefore an R script will be written to perform the analyses. Likewise, the gene enrichment analyses will be performed using an R script with the library **rrvgo**
 ### Protein clustering
-**Orthofinder** is the preferred option
-</ul>
+- **Orthofinder**
+  Version: 2.5.5-foss-2024a
+  Reason: The point of this software is to analyze and find orthologues and orthogroups[12]
 ## Time frame
 ### Genome assembly
 Depending on the amount of assembly software used, usually it hovers around the 15 hours per software. The scaffolding will only take around 1 hour and the RNA assembly around 6 hours
@@ -83,5 +83,6 @@ Orthofinder takes around 20 mins.
 [7] Ryan Poplin, Pi-Chuan Chang, David Alexander, Scott Schwartz, Thomas Colthurst, Alexander Ku, Dan Newburger, Jojo Dijamco, Nam Nguyen, Pegah T. Afshar, Sam S. Gross, Lizzie Dorfman, Cory Y. McLean, and Mark A. DePristo.A universal SNP and small-indel variant caller using deep neural networks. Nature Biotechnology 36, 983–987 (2018). <br>
 [8] Mosè Manni, Matthew R Berkeley, Mathieu Seppey, Felipe A Simão, Evgeny M Zdobnov, BUSCO Update: Novel and Streamlined Workflows along with Broader and Deeper Phylogenetic Coverage for Scoring of Eukaryotic, Prokaryotic, and Viral Genomes . Molecular Biology and Evolution, Volume 38, Issue 10, October 2021, Pages 4647–4654
 [9] Stanke, M., Diekhans, M., Baertsch, R. and Haussler, D. (2008). Using native and syntenically mapped cDNA alignments to improve de novo gene finding. Bioinformatics, doi: 10.1093/bioinformatics/btn013.
-[10] Stanke. M., Schöffmann, O., Morgenstern, B. and Waack, S. (2006). Gene prediction in eukaryotes with a generalized hidden Markov model that uses hints from external sources. BMC Bioinformatics 7, 62.
-</p>
+[10] Stanke. M., Schöffmann, O., Morgenstern, B. and Waack, S. (2006). Gene prediction in eukaryotes with a generalized hidden Markov model that uses hints from external sources. BMC Bioinformatics 7, 62
+[11] Li H. and Durbin R. (2009) Fast and accurate short read alignment with Burrows-Wheeler transform. Bioinformatics, 25, 1754-1760. [PMID: 19451168] 
+[12] Emms, D.M. and Kelly, S. (2015) OrthoFinder: solving fundamental biases in whole genome comparisons dramatically improves orthogroup inference accuracy, Genome Biology 16:157</p>
