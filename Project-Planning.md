@@ -32,44 +32,55 @@ Multiple assemblers will be tested and evaluated. At first, default parameters w
   Reason: This tool uses an algorithm of repeating graph as a core data structure, which I suspect it will be helpful for larger genomes. Additionally, its inputs are FASTA or FASTAQ files and can manage low quality reads [4]
 
 - **Canu**  
-  Version: 2.3-GCCcore-13.3.0-Java-11  
+  Version: 2.3-GCCcore-13.3.0-Java-11    
   Reason: This software is design to assemble reads from Nanopore (long-reads) by computing contigs [5]
 
 ### Genome Evaluation
-- **Busco**
-  Version: 5.8.2-gfbf-2024a
+
+- **Busco**  
+  Version: 5.8.2-gfbf-2024a  
   Reason: This tool is used for evaluating the genome assembly. It will output the completeness in terms of gene content of a genome assembly, dividing it into categories.
 
 ### Annotation
-- **BRAKER2**
-  Version: 3.0.8-foss-2024a
+- **BRAKER2**  
+  Version: 3.0.8-foss-2024a  
   Reason: This is a tool for whole genome annotation software which uses BRAKER [9] [10]
+
 ### Mapping
-- **BWA**
-  Version: 0.7.18-GCCcore-13.3.0 
+- **BWA**  
+  Version: 0.7.18-GCCcore-13.3.0  
   Reason: The purpose of mapping is to relate the short sequence files to the assembly. This tool is suitable for large genomes [11]
-- **Pilon**
-  Version: 1.24-Java-17
+
+- **Pilon**  
+  Version: 1.24-Java-17  
   Reason: The assembly will be improved using Illumina short reads.[6]
+
 ### Differential Expression and gene enrichment analysis
-**Deseq2** is a library in R that can be used to detect diferentially expressed genes. Therefore an R script will be written to perform the analyses. Likewise, the gene enrichment analyses will be performed using an R script with the library **rrvgo**
+- **Deseq2**  
+  Version:  
+  Reason: Library in R that can be used to detect differentially expressed genes. Therefore an R script will be written to perform the analyses. [13]
+
+- **rrvgo**  
+  Version:  
+  Reason: The gene enrichment analyses will be performed using an R script with the library **rrvgo**
 ### Protein clustering
-- **Orthofinder**
-  Version: 2.5.5-foss-2024a
-  Reason: The point of this software is to analyze and find orthologues and orthogroups[12]
+- **Orthofinder**  
+  Version: 2.5.5-foss-2024a  
+  Reason: The point of this software is to analyze and find orthologues and orthogroups [12]
 ## Time frame
-### Genome assembly
-Depending on the amount of assembly software used, usually it hovers around the 15 hours per software. The scaffolding will only take around 1 hour and the RNA assembly around 6 hours
-### Assembly evaluation
-BUSCO usually takes around 9 hours
-### Annotation
-Around half an hour to complete
-### Mapping
-Around 1 hour
-### Differential Expression and gene enrichment analysis
-Usually scripts in R do not take that long to run, so an estimate of 10 mins for both analyses is enough.
-### Protein clustering
-Orthofinder takes around 20 mins.
+This time accounts for estimated amount of time dedicated to each task and the amount of time it will take running. The format for "Deadline" is the following dd-mm-yy.
+| Phase| Time duration | Deadline |
+| --- | --- | --- |
+| `Project Planning` | 4h | 10-04-2026 |
+| `Data preprocessing` | 3h | 15-04-2026 |
+| `Genome assembly` | 15h per software | 16-04-2026 |
+| `Genome polishing` | 10h  | 21-04-2026 |
+| `Assembly evaluation` | 13 hours | 21-04-2026 |
+| `Annotation` | 3h | 05-05-2026 |
+| `Mapping` | 3h | 11-05-2026 |
+| `Differential Expression and gene enrichment analysis` | 2h | 19-05-2026 |
+| `Protein clustering` | 2h | 21-05-2026 |
+
 ## Data management
 
 ## References
@@ -85,4 +96,7 @@ Orthofinder takes around 20 mins.
 [9] Stanke, M., Diekhans, M., Baertsch, R. and Haussler, D. (2008). Using native and syntenically mapped cDNA alignments to improve de novo gene finding. Bioinformatics, doi: 10.1093/bioinformatics/btn013.
 [10] Stanke. M., Schöffmann, O., Morgenstern, B. and Waack, S. (2006). Gene prediction in eukaryotes with a generalized hidden Markov model that uses hints from external sources. BMC Bioinformatics 7, 62
 [11] Li H. and Durbin R. (2009) Fast and accurate short read alignment with Burrows-Wheeler transform. Bioinformatics, 25, 1754-1760. [PMID: 19451168] 
-[12] Emms, D.M. and Kelly, S. (2015) OrthoFinder: solving fundamental biases in whole genome comparisons dramatically improves orthogroup inference accuracy, Genome Biology 16:157</p>
+[12] Emms, D.M. and Kelly, S. (2015) OrthoFinder: solving fundamental biases in whole genome comparisons dramatically improves orthogroup inference accuracy, Genome Biology 16:157
+[13] Love, M.I., Huber, W., Anders, S. (2014) Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2. Genome Biology, 15:550. https://doi.org/10.1186/s13059-014-0550-8
+[14] Sayols, S (2023). rrvgo: a Bioconductor package for interpreting lists of Gene Ontology terms. microPublication Biology. 10.17912/micropub.biology.000811
+</p>
