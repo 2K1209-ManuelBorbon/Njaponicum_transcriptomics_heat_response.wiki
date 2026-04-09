@@ -56,6 +56,64 @@ This time accounts for estimated amount of time dedicated to each task and the a
 
 ## Data management
 
+### Working directory structure
+
+```
+~/Genome_Analysis/Njaponicum_transcriptomics_heat_response/
+├── analyses/
+│   ├── 01_preprocessing/
+│   │   ├── fastqc_raw/
+│   │   ├── fastqc_trim/
+│   │   └── trimmomatic/
+│   ├── 02_genome_assembly/
+│   │   ├── flye/
+│   │   └── canu/
+│   ├── 03_polishing/
+│   │   └── pilon/
+│   ├── 04_evaluation/
+│   │   └── busco/
+│   ├── 05_annotation/
+│   │   └── braker2/
+│   ├── 06_mapping/
+│   │   └── bwa/
+│   ├── 07_expression/
+│   │   ├── deseq2/
+│   │   └── rrvgo/
+│   └── 08_protein_clustering/
+│       └── orthofinder/
+├── code/
+│   ├── 0_gather_data.sh
+│   ├── 1_preprocessing.sh
+│   ├── 2_genome_assembly.sh
+│   ├── 3_polishing.sh
+│   ├── 4_evaluation.sh
+│   ├── 5_annotation.sh
+│   ├── 6_mapping.sh
+│   ├── 7_expression.R
+│   └── 8_orthofinder.sh
+└── data/
+    ├── metadata/
+    │   └── sample_info.tsv
+    ├── raw_data/
+    │   ├── illumina/
+    │   ├── nanopore/
+    │   ├── hic/
+    │   └── rnaseq/
+    ├── trimmed_data/
+    └── assembled_genome/
+```
+
+### File name convention
+* Raw data: Keep original GSA accession names (e.g., CRA011577.fastq.gz)
+
+* Trimmed data: {GSA accession name}.trimmed.fastq.gz
+
+* Assemblies: chromosome3.flye.fasta, chromosome3.canu.fasta
+
+* Evaluations: busco_chromosome3_short_summary.txt
+
+* Expression results: deseq2_heat_timepoints.csv
+
 ## References
 
 <p>[1] Zhou, X., Peng, T., Zeng, Y., Cai, Y., Zuo, Q., Zhang, L., Dong, S., & Liu, Y. (2023). Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses. Frontiers in Plant Science, 14, 1271357. https://doi.org/10.3389/fpls.2023.1271357 <br>
