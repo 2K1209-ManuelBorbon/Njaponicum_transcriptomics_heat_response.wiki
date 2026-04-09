@@ -1,5 +1,7 @@
 ## Contents
 - [Overview](#Overview)
+- [Goals](#Goals)
+- [Data](#Data-description)
 - [Software and analyses](#Software-and-analyses)
 - [Time frame](#Time-frame)
 - [Data management](#Data-management)
@@ -8,6 +10,16 @@
 ## Overview
 _Niphotrichum japonicum_ is a bryophyte that can survive long periods of time under conditions of heat and drought stress. Therefore, the aim of this project is to _de novo_ assembled the chromosome 3 of _Niphotrichum japonicum_, it was preferred to focus on chromosome 3 due to lack of time and resources to identify heat-responsive genes. The data will be retrieved form the paper by Zhou et al. (2023), and it consists of genomic data (Illumina short-reads, Nanopore long-reads, Hi-C proximity-ligation reads, and RNA-seq) retrieved from the gametophytes exposed at 42°C for 1h, 3h, 6h and 12h with three replicates per time point.
 
+## Goals
+* Assemble chromosome 3 from _Niphotrichum japonicum_ using genomic data
+* Evaluate expression data to determine the heat-responsive genes.
+
+## Data description
+| Name| Description| 
+| --- | --- | --- |
+| `CRA011577` | RNA clean reads of Niphotrichum japonicum| 
+| `CRA011577` | RNA clean reads of Niphotrichum japonicum| 
+| `CRA011577` | RNA clean reads of Niphotrichum japonicum| 
 ## Software and analyses
 Here you can find all software and planned analyses for the project. To see more information like tested parameters, redirect to each of the analyses stages READ.ME file.
 
