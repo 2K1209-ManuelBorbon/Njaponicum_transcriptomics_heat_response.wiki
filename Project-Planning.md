@@ -16,86 +16,30 @@ _Niphotrichum japonicum_ is a bryophyte that can survive long periods of time un
 
 ## Data description
 | Name| Description| 
-| --- | --- | --- |
+| --- | --- |
 | `CRA011577` | RNA clean reads of Niphotrichum japonicum| 
-| `CRA011577` | RNA clean reads of Niphotrichum japonicum| 
-| `CRA011577` | RNA clean reads of Niphotrichum japonicum| 
+| `CRA011577` | Hi-C clean reads of Niphotrichum japonicum| 
+| `CRA011577` | Nanopore raw reads of Niphotrichum japonicum|
+| `CRA011577` | Illumina clean reads of Niphotrichum japonicum| 
+
 ## Software and analyses
 Here you can find all software and planned analyses for the project. To see more information like tested parameters, redirect to each of the analyses stages READ.ME file.
 
-### Data preprocessing
+| Process | Software | Type of input data | Type of output data |
+| --- | --- | --- | --- |
+| Data preprocessing (Quality control) | FAST QC | FastaQ format files (can also open BAM/SAM) | One HTML file and one zip archive |
+| Data preprocessing (Trimming) | Trimmomatic | One Fasta file | One Fasta file |
+| Genome Assembly | Flye | One Fasta or FastaQ file (uncompressed or compressed with gz) | One Fasta file |
+| Genome Assembly | Canu | One Fasta or FastaQ file, or both | One .report file, trimmedReads.fasta.gz, .correctedReads.fasta.gz, .contigs.fasta, .unassembled.fasta, .contigs.layout, .contigs.layout.readToTig, .contigs.layout.tigInfo |
+| Genome Evaluation | Busco | One Fasta or protein fasta file | 2 summary docs (.json and .txt), 2 folders (one log, one labelled "run" containing 2 short summaries and 8 detail files) |
+| Annotation | BRAKER2 | One .BAM file and one .fasta file | One .gtf file |
+| Mapping | BWA | Illumina 1.3+ read format (quality equals ASCII-64) | One .SAM file |
+| Mapping (Improvement) | Pilon | One Fasta file and 2 or more BAM files | One Fasta file and an optional VCF file |
+| Differential Expression | Deseq2 (R library) | Count data / expression data (from R script) | List of differentially expressed genes |
+| Gene Enrichment Analysis | rrvgo (R library) | Gene lists / GO terms (from R script) | Reduced GO term sets and semantic similarity results |
+| Protein clustering | Orthofinder | One Fasta file with amino acid sequences | Several files: orthologues/orthogroups (2 .csv, 1 .txt), count files (1 .txt, 1 .csv), orthogroup statistics (3 .csv) |
 
-Data for chromosome 3 will be retrieved from the "Data availability statement" section in the paper by Zhou et al. (2023).
 
-- **FAST QC** [2]  
-  Version: 0.12.1-Java-11  
-  Reason: This tool is used to know the quality of the data raw sequence data and to detect early problems. Its output is going to be report including graphs and summaries  
-  Input: FastaQ format files by default. It can also open BAM/SAM files.  
-  Output: One HTML file and one zip archive.  
-
-- **Trimmomatic** [3]  
-  Version: 0.39-Java-17  
-  Reason: It performs trimming of Illumina pair-end and single-end data, which helps to improve quality of the data.  
-  Input: One Fasta file  
-  Output: One Fasta file.  
-
-### Genome Assembly
-
-Multiple assemblers will be tested and evaluated. At first, default parameters will be used but if the evaluation doesn't seem sufficient parameters will be changed.
-
-- **Flye** [4]  
-  Version: 2.9.6-GCC-13.3.0  
-  Reason: This tool uses an algorithm of repeating graph as a core data structure, which I suspect it will be helpful for larger genomes. Additionally, its inputs are FASTA or FASTAQ files and can manage low quality reads.  
-  Input: One Fasta or FastaQ file, uncompressed or compressed with gz  
-  Output: One Fasta file.  
-
-- **Canu** [5]  
-  Version: 2.3-GCCcore-13.3.0-Java-11    
-  Reason: This software is design to assemble reads from Nanopore (long-reads) by computing contigs.   
-  Input: One Fasta or FastaQ file, or both.  
-  Output: One .report file, trimmedReads.fasta.gz, .correctedReads.fasta.gz, .contigs.fasta, .unassembled.fasta, .contigs.layout, .contigs.layout.readToTig and .contigs.layout.tigInfo  
-
-### Genome Evaluation
-
-- **Busco** [8]  
-  Version: 5.8.2-gfbf-2024a  
-  Reason: This tool is used for evaluating the genome assembly. It will output the completeness in terms of gene content of a genome assembly, dividing it into categories.s   
-  Input: One Fasta or protein fasta file.  
-  Output: 2 summary docs (.json and .txt), 2 folders one containing the log and the other one labelled run. Run contains 2 short summaries (.json and .txt) and 8 files detailing different parts of the run.
-
-### Annotation
-- **BRAKER2** [9] [10]  
-  Version: 3.0.8-foss-2024a  
-  Reason: This is a tool for whole genome annotation software which uses BRAKER  
-  Input: 2 files, one .BAM file and .fasta file.  
-  Output: 1 .gtf file
-
-### Mapping
-- **BWA** [11]  
-  Version: 0.7.18-GCCcore-13.3.0  
-  Reason: The purpose of mapping is to relate the short sequence files to the assembly. This tool is suitable for large genomes  
-  Input: 1 Illumina 1.3+ read format (quality equals ASCII-64)  
-  Output: 1 .SAM file
-
-- **Pilon** [6]  
-  Version: 1.24-Java-17  
-  Reason: The assembly will be improved using Illumina short reads.  
-  Input: 1 Fasta file and 2 or more BAM files    
-  Output: 1 Fasta File and a optional VCF file
-
-### Differential Expression and gene enrichment analysis
-- **Deseq2** [13]  
-  Reason: Library in R that can be used to detect differentially expressed genes. Therefore an R script will be written to perform the analyses. 
-
-- **rrvgo** [14]  
-  Reason: The gene enrichment analyses will be performed using an R script with the library **rrvgo**
-
-### Protein clustering
-- **Orthofinder** [12]  
-  Version: 2.5.5-foss-2024a  
-  Reason: The point of this software is to analyze and find orthologues and orthogroups  
-  Input: 1 Fasta file with amino acid sequences.    
-  Output: Several files describing orthologues and orthogroups. Relating orthogroups it creates 3 files, 2 .csv and 1 .txt, 2 count based files, one .txt and .csv, and 3 files about orthogroup statistics in a .csv format.
 ## Time frame
 This time accounts for estimated amount of time dedicated to each task and the amount of time it will take running. The format for "Deadline" is the following dd-mm-yy.
 | Phase| Time duration | Deadline |
