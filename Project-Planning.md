@@ -28,7 +28,7 @@ Here you can find all software and planned analyses for the project. To see more
 | Process | Software | Type of input data | Type of output data |
 | --- | --- | --- | --- |
 | Data preprocessing (Quality control) | FAST QC | FastaQ format files (can also open BAM/SAM) | One HTML file and one zip archive |
-| Data preprocessing (Trimming) | Trimmomatic | One Fasta file | One Fasta file |
+| Data preprocessing (Trimming) | Trimmomatic | 2 Fasta file | 4 Fasta file, but for next analyses only the paired ones will be considered |
 | Genome Assembly | Flye | One Fasta or FastaQ file (uncompressed or compressed with gz) | One Fasta file |
 | Genome Assembly | Canu | One Fasta or FastaQ file, or both | One .report file, trimmedReads.fasta.gz, .correctedReads.fasta.gz, .contigs.fasta, .unassembled.fasta, .contigs.layout, .contigs.layout.readToTig, .contigs.layout.tigInfo |
 | Genome Masking| RepeatMasker | One Fasta | 3 files, 1 containing interspersed or simple repeats have been masked|
