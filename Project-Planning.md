@@ -31,7 +31,10 @@ Here you can find all software and planned analyses for the project. To see more
 | Data preprocessing (Trimming) | Trimmomatic | One Fasta file | One Fasta file |
 | Genome Assembly | Flye | One Fasta or FastaQ file (uncompressed or compressed with gz) | One Fasta file |
 | Genome Assembly | Canu | One Fasta or FastaQ file, or both | One .report file, trimmedReads.fasta.gz, .correctedReads.fasta.gz, .contigs.fasta, .unassembled.fasta, .contigs.layout, .contigs.layout.readToTig, .contigs.layout.tigInfo |
-| Genome Evaluation | Busco | One Fasta or protein fasta file | 2 summary docs (.json and .txt), 2 folders (one log, one labelled "run" containing 2 short summaries and 8 detail files) |
+| Genome Masking| RepeatMasker | One Fasta | 3 files, 1 containing interspersed or simple repeats have been masked|
+| Assembly scaffolding| Yahs | One Fasta and one BAM file | A Fasta file and several AGP files|
+| RNA assembly | Trinity| 1 Fasta or Fastq file | A Fasta file |
+| Genome Evaluation | Merqury| One Fasta or protein fasta file | 2 summary docs (.json and .txt), 2 folders (one log, one labelled "run" containing 2 short summaries and 8 detail files) |
 | Annotation | BRAKER2 | One .BAM file and one .fasta file | One .gtf file |
 | Mapping | BWA | Illumina 1.3+ read format (quality equals ASCII-64) | One .SAM file |
 | Mapping (Improvement) | Pilon | One Fasta file and 2 or more BAM files | One Fasta file and an optional VCF file |
@@ -46,8 +49,10 @@ This time accounts for estimated amount of time dedicated to each task and the a
 | --- | --- | --- |
 | `Project Planning` | 4h | 10-04-2026 |
 | `Data preprocessing` | 3h | 15-04-2026 |
-| `Genome assembly` | 15h per software | 16-04-2026 |
+| `Genome assembly` | 35h per software | 16-04-2026 |
 | `Genome polishing` | 10h  | 21-04-2026 |
+| `Assembly scaffollding` | 2h | 21-04-2026 |
+| `RNA assembly` | 7h  | 21-04-2026 |
 | `Assembly evaluation` | 13 hours | 21-04-2026 |
 | `Annotation` | 3h | 05-05-2026 |
 | `Mapping` | 3h | 11-05-2026 |
@@ -130,4 +135,5 @@ This time accounts for estimated amount of time dedicated to each task and the a
 [12] Emms, D.M. and Kelly, S. (2015) OrthoFinder: solving fundamental biases in whole genome comparisons dramatically improves orthogroup inference accuracy, Genome Biology 16:157 <br>
 [13] Love, M.I., Huber, W., Anders, S. (2014) Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2. Genome Biology, 15:550. https://doi.org/10.1186/s13059-014-0550-8 <br>
 [14] Sayols, S (2023). rrvgo: a Bioconductor package for interpreting lists of Gene Ontology terms. microPublication Biology. 10.17912/micropub.biology.000811
+[15] Chenxi Zhou, Shane A. McCarthy, Richard Durbin. YaHS: yet another Hi-C scaffolding tool. Bioinformatics, 39(1), btac808.
 </p>
