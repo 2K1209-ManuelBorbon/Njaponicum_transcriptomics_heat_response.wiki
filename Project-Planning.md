@@ -101,7 +101,7 @@ This time accounts for estimated amount of time dedicated to each task and the a
 └── data/
     ├── metadata/
     │   └── sample_info.tsv
-    ├── raw_data/
+    ├── raw_data/ -> symbolic link, data won't be storaged in this github directory
     │   ├── illumina/
     │   ├── nanopore/
     │   ├── hic/
