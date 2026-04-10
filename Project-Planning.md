@@ -88,16 +88,6 @@ This time accounts for estimated amount of time dedicated to each task and the a
 │   │   └── rrvgo/
 │   └── 08_protein_clustering/
 │       └── orthofinder/
-├── code/
-│   ├── 0_gather_data.sh
-│   ├── 1_preprocessing.sh
-│   ├── 2_genome_assembly.sh
-│   ├── 3_polishing.sh
-│   ├── 4_evaluation.sh
-│   ├── 5_annotation.sh
-│   ├── 6_mapping.sh
-│   ├── 7_expression.R
-│   └── 8_orthofinder.sh
 └── data/
     ├── metadata/
     │   └── sample_info.tsv
