@@ -34,7 +34,9 @@ Here you can find all software and planned analyses for the project. To see more
 | Genome Masking| RepeatMasker | One Fasta | 3 files, 1 containing interspersed or simple repeats have been masked|
 | Assembly scaffolding| Yahs | One Fasta and one BAM file | A Fasta file and several AGP files|
 | RNA assembly | Trinity| 1 Fasta or Fastq file | A Fasta file |
-| Genome Evaluation | Merqury| One Fasta or protein fasta file | 2 summary docs (.json and .txt), 2 folders (one log, one labelled "run" containing 2 short summaries and 8 detail files) |
+| Genome Evaluation | Merqury| One assembly fasta file | Several files detailing metrics about the assembly |
+| Genome Evaluation | Busco | One Fasta or protein fasta file | 2 summary docs (.json and .txt), 2 folders (one log, one labelled "run" containing 2 short summaries and 8 detail files) |
+| Genome Evaluation | Quast| One assembly in Fasta format | Several files detailing the metrics of the assembly |
 | Annotation | BRAKER2 | One .BAM file and one .fasta file | One .gtf file |
 | Mapping | BWA | Illumina 1.3+ read format (quality equals ASCII-64) | One .SAM file |
 | Mapping (Improvement) | Pilon | One Fasta file and 2 or more BAM files | One Fasta file and an optional VCF file |
@@ -134,6 +136,8 @@ This time accounts for estimated amount of time dedicated to each task and the a
 [11] Li H. and Durbin R. (2009) Fast and accurate short read alignment with Burrows-Wheeler transform. Bioinformatics, 25, 1754-1760. [PMID: 19451168] <br>
 [12] Emms, D.M. and Kelly, S. (2015) OrthoFinder: solving fundamental biases in whole genome comparisons dramatically improves orthogroup inference accuracy, Genome Biology 16:157 <br>
 [13] Love, M.I., Huber, W., Anders, S. (2014) Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2. Genome Biology, 15:550. https://doi.org/10.1186/s13059-014-0550-8 <br>
-[14] Sayols, S (2023). rrvgo: a Bioconductor package for interpreting lists of Gene Ontology terms. microPublication Biology. 10.17912/micropub.biology.000811
-[15] Chenxi Zhou, Shane A. McCarthy, Richard Durbin. YaHS: yet another Hi-C scaffolding tool. Bioinformatics, 39(1), btac808.
+[14] Sayols, S (2023). rrvgo: a Bioconductor package for interpreting lists of Gene Ontology terms. microPublication Biology. 10.17912/micropub.biology.000811 <br>
+[15] Chenxi Zhou, Shane A. McCarthy, Richard Durbin. YaHS: yet another Hi-C scaffolding tool. Bioinformatics, 39(1), btac808. <br>
+[16] Alexey Gurevich, Vladislav Saveliev, Nikolay Vyahhi and Glenn Tesler,
+QUAST: quality assessment tool for genome assemblies, Bioinformatics (2013) 29 (8): 1072-1075. doi: 10.1093/bioinformatics/btt086](http://dx.doi.org/10.1093/bioinformatics/btt086 <br>
 </p>
