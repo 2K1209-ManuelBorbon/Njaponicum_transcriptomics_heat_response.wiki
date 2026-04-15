@@ -18,9 +18,9 @@ _Niphotrichum japonicum_ is a bryophyte that can survive long periods of time un
 | Name| Description| 
 | --- | --- |
 | `CRA011577` | RNA clean reads of Niphotrichum japonicum| 
-| `CRA011577` | Hi-C clean reads of Niphotrichum japonicum| 
-| `CRA011577` | Nanopore raw reads of Niphotrichum japonicum|
-| `CRA011577` | Illumina clean reads of Niphotrichum japonicum| 
+| `CRA011557` | Hi-C clean reads of Niphotrichum japonicum| 
+| `CRA011558` | Nanopore raw reads of Niphotrichum japonicum|
+| `CRA011555` | Illumina clean reads of Niphotrichum japonicum| 
 
 ## Software and analyses
 Here you can find all software and planned analyses for the project. To see more information like tested parameters, redirect to each of the analyses stages READ.ME file.
@@ -37,7 +37,8 @@ Here you can find all software and planned analyses for the project. To see more
 | Genome Evaluation | Merqury| One assembly fasta file | Several files detailing metrics about the assembly |
 | Genome Evaluation | Busco | One Fasta or protein fasta file | 2 summary docs (.json and .txt), 2 folders (one log, one labelled "run" containing 2 short summaries and 8 detail files) |
 | Genome Evaluation | Quast| One assembly in Fasta format | Several files detailing the metrics of the assembly |
-| Annotation | BRAKER2 | One .BAM file and one .fasta file | One .gtf file |
+| Annotation (structural)| BRAKER2 | One .BAM file and one .fasta file | One .gtf file |
+| Annotation (functinal) | eggNOG-mapper | One .fasta file | Several files detailing annotation, predictef sequences by CDS, GFF predicted from CDS, sequences without annotation, among others|
 | Mapping | BWA | Illumina 1.3+ read format (quality equals ASCII-64) | One .SAM file |
 | Mapping (Improvement) | Pilon | One Fasta file and 2 or more BAM files | One Fasta file and an optional VCF file |
 | Differential Expression | Deseq2 (R library) | Count data / expression data (from R script) | List of differentially expressed genes |
@@ -56,7 +57,7 @@ This time accounts for estimated amount of time dedicated to each task and the a
 | `Assembly scaffollding` | 2h | 21-04-2026 |
 | `RNA assembly` | 7h  | 21-04-2026 |
 | `Assembly evaluation` | 13 hours | 21-04-2026 |
-| `Annotation` | 3h | 05-05-2026 |
+| `Annotation (structural and functional)` | 6h | 05-05-2026 |
 | `Mapping` | 3h | 11-05-2026 |
 | `Differential Expression and gene enrichment analysis` | 2h | 19-05-2026 |
 | `Protein clustering` | 2h | 21-05-2026 |
@@ -130,4 +131,14 @@ This time accounts for estimated amount of time dedicated to each task and the a
 [15] Chenxi Zhou, Shane A. McCarthy, Richard Durbin. YaHS: yet another Hi-C scaffolding tool. Bioinformatics, 39(1), btac808. <br>
 [16] Alexey Gurevich, Vladislav Saveliev, Nikolay Vyahhi and Glenn Tesler,
 QUAST: quality assessment tool for genome assemblies, Bioinformatics (2013) 29 (8): 1072-1075. doi: 10.1093/bioinformatics/btt086](http://dx.doi.org/10.1093/bioinformatics/btt086 <br>
+[17] eggNOG-mapper v2: functional annotation, orthology assignments, and domain 
+    prediction at the metagenomic scale. Carlos P. Cantalapiedra, 
+    Ana Hernandez-Plaza, Ivica Letunic, Peer Bork, Jaime Huerta-Cepas. 2021.
+    Molecular Biology and Evolution, msab293, https://doi.org/10.1093/molbev/msab293 <br>
+[18] eggNOG 5.0: a hierarchical, functionally and phylogenetically annotated
+    orthology resource based on 5090 organisms and 2502 viruses. Jaime
+    Huerta-Cepas, Damian Szklarczyk, Davide Heller, Ana Hernández-Plaza, Sofia
+    K Forslund, Helen Cook, Daniel R Mende, Ivica Letunic, Thomas Rattei, Lars
+    J Jensen, Christian von Mering, Peer Bork Nucleic Acids Res. 2019 Jan 8;
+    47(Database issue): D309–D314. doi: 10.1093/nar/gky1085 
 </p>
