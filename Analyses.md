@@ -1,4 +1,4 @@
-## Data Quality Control & Preprocessing Pipeline
+# Data Quality Control & Preprocessing Pipeline
 This page outlines the preprocessing and quality control workflow used to the raw sequencing data for later uses in the project. It accounts for short-read Illumina data, Hi-C data and long-read Nanopore data.
 
 ## Overview
