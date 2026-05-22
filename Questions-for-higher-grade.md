@@ -121,7 +121,7 @@ From a methodology standpoint, increasing replicates is helpful though it comes 
 
 
 # Extra analyses questions
-#¤ Hi-C assay
+## Hi-C assay
 **What major limitation of short reads does Nanopore overcome?**
 
 Repetitive regions. Usually repetitive regions are longer than the range a short read is, Nanopore doesn't have to deal with this problem as it has a bigger range of kb.
@@ -154,3 +154,16 @@ Assemblers can make mistakes, and their assembly can also be a biased by the alg
 
 **Why is choosing k important?**
 Choosing a good k length can determine how fragmented or the amount of missamblies are present. A small k length makes it hard to differentiate so missasemblies happen, and a big one is too restrictive so it becomes fragmented. Usually, assemblers test various k-mer sizes.
+
+##RRVGO
+** Choose one significantly enriched GO term and identify genes from your dataset that contributed to its enrichment.**
+
+One of the regions that was enriched was: ribonucleoprotein complex , with the genes: g1238/g1466/g1479/g1787/g1832/g2002/g2004/g2321/g2476/g2485/g2501/g592/g798/g997/g998/g999. With a p value and a adjusted p value of 7.1468023403444e-05 (p-value), 0.0248470494699307 (p-adjusted).
+
+**Find a GO term with many annotated genes that wasn't significantly enriched. Explain why.**
+
+RNA splicing, via transesterification reactions was one of the GO terms that wasn't significantly enriched, with 13 genes. This may happen due to it not being a node in the tree really frequented by other terms during the enrichment as it can be described by other broader term that really was visited by more other terms.
+
+** Which GO term had the lowest adjusted p-value? How does it compare to the non-adjusted p-value? How would you explain the change?**
+
+The lowest GO term in terms of p-adj value is obsolete cytosolic part (0.0119910982905515). The original p-value is: 1.14967385336064e-05. This difference can be explained by the methods used to calculate adjusted p-values. They utilize correction like Bonferroni or Benjamini and Hochberg method. This is done as method to select relevant features.
